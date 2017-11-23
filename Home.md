@@ -21,6 +21,11 @@
   - Used by most other solutions online
 
 
+# Repositories
+- [Keras Examples](https://github.com/fchollet/keras/tree/master/examples)
+- [Keras Quora Question Pairs](https://github.com/bradleypallen/keras-quora-question-pairs)
+
+
 # Cloud Computing
 - [Google Cloud Platform](https://console.cloud.google.com/freetrial?page=0)
   - $300 credit for free
