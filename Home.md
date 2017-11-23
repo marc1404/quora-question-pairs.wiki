@@ -1,1 +1,26 @@
-Welcome to the quora-question-pairs wiki!
+# Blog Posts
+- [How to predict Quora Question Pairs using Siamese Manhattan LSTM](https://medium.com/mlreview/implementing-malstm-on-kaggles-quora-question-pairs-competition-8b31b0b16a07)
+- [Duplicate Question Detection with Deep Learning on Quora Dataset](http://www.erogol.com/duplicate-question-detection-deep-learning/)
+- [Semantic Question Matching with Deep Learning](https://engineering.quora.com/Semantic-Question-Matching-with-Deep-Learning)
+  - Directly from engineers at Quora
+- [Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
+  - Author: colah's blog
+  - Quality: usually high quality blog posts
+- [Learn TensorFlow and deep learning, without a Ph.D.](https://cloud.google.com/blog/big-data/2017/01/learn-tensorflow-and-deep-learning-without-a-phd)
+  - Author: Google Cloud Platform Developer Advocate
+
+
+# Libraries
+- [word2vec](https://github.com/dav/word2vec)
+
+
+# Frameworks
+- [Keras](https://keras.io/)
+  - Builds on TensorFlow
+  - Easy API & good Developer Experience (DX)
+  - Used by most other solutions online
+
+
+# Cloud Computing
+- [Google Cloud Platform](https://console.cloud.google.com/freetrial?page=0)
+  - $300 credit for free
