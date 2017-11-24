@@ -29,3 +29,7 @@
 # Cloud Computing
 - [Google Cloud Platform](https://console.cloud.google.com/freetrial?page=0)
   - $300 credit for free
+
+# Cleaning Functions
+- [Natural Language Toolkit] (http://www.nltk.org/)
+- [Natural Language Processing with Python book] (http://www.nltk.org/book/)
