@@ -33,3 +33,6 @@
 # Cleaning Functions
 - [Natural Language Toolkit] (http://www.nltk.org/)
 - [Natural Language Processing with Python book] (http://www.nltk.org/book/)
+
+# Questions?
+- [how to train our own word embeddings using Quora's text corpus?]
