@@ -12,13 +12,14 @@
 
 # Libraries
 - [word2vec](https://github.com/dav/word2vec)
-
+  - [Tutorial for creating own embedding](https://www.kaggle.com/c/word2vec-nlp-tutorial)
 
 # Frameworks
 - [Keras](https://keras.io/)
   - Builds on TensorFlow
   - Easy API & good Developer Experience (DX)
   - Used by most other solutions online
+  - [Visualization](https://keras.io/visualization/)
 
 
 # Repositories
@@ -30,9 +31,11 @@
 - [Google Cloud Platform](https://console.cloud.google.com/freetrial?page=0)
   - $300 credit for free
 
+
 # Cleaning Functions
 - [Natural Language Toolkit](http://www.nltk.org/)
 - [Natural Language Processing with Python book](http://www.nltk.org/book/)
+
 
 # Questions?
 - How to train our own word embeddings using Quora's text corpus?
