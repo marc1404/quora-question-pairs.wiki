@@ -40,3 +40,4 @@
 # Questions?
 - How to train our own word embeddings using Quora's text corpus?
 - How to treat words that are linked together by a / ?
+- Does pre vs post padding have a meaningful effect on performance?
