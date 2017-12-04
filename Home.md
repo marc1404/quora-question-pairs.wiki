@@ -13,6 +13,7 @@
 # Libraries
 - [word2vec](https://github.com/dav/word2vec)
   - [Tutorial for creating own embedding](https://www.kaggle.com/c/word2vec-nlp-tutorial)
+  - [Word2Vec Keras Tutorial](http://adventuresinmachinelearning.com/word2vec-keras-tutorial/)
 
 # Frameworks
 - [Keras](https://keras.io/)
